@@ -1,0 +1,333 @@
+{
+  "task_id": "XCSOA.SE12.R03.PUBLIC_RELEASE.20261129",
+  "release_candidate": "v0.1.0-rc.1",
+  "qualification": [
+    "RESEARCH_CANDIDATE",
+    "NOT_ACTIVE",
+    "NOT_PRODUCTION_QUALIFIED"
+  ],
+  "target_repository": "chenxuanwu107-cell/xcsoa-se12-r03",
+  "target_tag": "v0.1.0-rc.1",
+  "release_type": "pre-release",
+  "license_version": "0.1.0",
+  "license_effectiveness": "Express adoption and authorized recorded first public publication required",
+  "source_baseline": "G3 v1.0",
+  "upstream_sha256": "f3d1c3861b943affad18f3e2856a011a4e3b6da1f0b498209065cff9cafdf412",
+  "r01_r02_public_baseline": "58f4152363e3e80718bf7ec372a78ac734e90157",
+  "self_exclusion": "This file is excluded from its own file records. External checksums and Git identity bind its exact bytes.",
+  "file_count_including_manifest": 53,
+  "files": [
+    {
+      "path": ".gitignore",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 29,
+      "sha256": "60c9bdd905fcf45ac485c680d32e9773962cf061b6f041dcddd033911558a672"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 345,
+      "sha256": "d26169b54c7910d7355ec46e06a746e9e8babb4a78a2eadb33e4e7f898183e33"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 671,
+      "sha256": "5aee33805c195b6b0dbd826233ef3b8484c259f84cbd4125e47d8bed19c6063c"
+    },
+    {
+      "path": "FILE_LIST.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 3569,
+      "sha256": "7c1e28ccb90f1207daab727c2c80317d1618ad651ff665a6a6fcb7246f89bea8"
+    },
+    {
+      "path": "LICENSE",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 17951,
+      "sha256": "52d57e3c3bdf84086cdb1891819e5d10585e8d83c63a7ac6c6b6fb4be3e32a04"
+    },
+    {
+      "path": "NATIVE_ACCEPTANCE_REPORT.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 943,
+      "sha256": "607e45bcfcbb3843c2b3f913114e582d625a0ac2232dd3a129949fda1622aa28"
+    },
+    {
+      "path": "README.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 2521,
+      "sha256": "22d31c1e576d6dd09dd5de3d1936ff546c76112e897c67476bc25e83d1331f95"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 2173,
+      "sha256": "b224d6cab0961e0ea9014de56d902cc3060bf7cec730b8bd456890cf59b0ba08"
+    },
+    {
+      "path": "ROADMAP.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 332,
+      "sha256": "09ad83b393153cdf2e222ec071dec4cd643054f3cc7d8c99fa301f7d00413e8f"
+    },
+    {
+      "path": "SECURITY.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 1112,
+      "sha256": "625f5de0c94ab60fe788c885aa8d760100f9a708ec5f8db74e7b5d61b492040f"
+    },
+    {
+      "path": "docs/COMBINED_EXAMPLE.md",
+      "classification": "PUBLIC_SYNTHETIC_EXAMPLE",
+      "bytes": 868,
+      "sha256": "b353a8449183268e2634a9b77fd7f5abb6269c3459d084bcc4f684ba2165e8c0"
+    },
+    {
+      "path": "docs/PERSONAL_USE.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 493,
+      "sha256": "3e49a075b7aa5f3ba63162e10ee1525440b598fa33517a1865f28ff71c2ff256"
+    },
+    {
+      "path": "docs/QUICK_START.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 981,
+      "sha256": "06a9a39ec8285ac4350a6c4d204125132f1c466630530ce818b9ec589356c887"
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 2849,
+      "sha256": "8dcf4a8d131d74ecc22447c1f987270c9011750c6aee07c3c0d50139257cdf93"
+    },
+    {
+      "path": "docs/TESTS.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 702,
+      "sha256": "de2b6394183c599359da22651cbce18dbdda9c0e4d99e17d0d6cb21d7ab09367"
+    },
+    {
+      "path": "legal/CLOUD_PROCESSING.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 680,
+      "sha256": "7df091faf3e5e76f27e6c08e11d9186c480b75f005d7b517a9a25fe46df45832"
+    },
+    {
+      "path": "legal/FAQ.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 912,
+      "sha256": "d7c11e8ecc2a6b595f9e5a5252f1394766852ba3ddef7a08f9d2129b8094e69a"
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.en.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 388,
+      "sha256": "8f3f68ba7da064bdcc09cf10e1f19e31dc7b0ea0d95447d9ab892076a192255c"
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.zh-CN.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 13363,
+      "sha256": "3b9e6c62bcae6f4aac7bde66ee64cbb8abf7a6524b79e491f71e2f8c10e888c6"
+    },
+    {
+      "path": "legal/PLATFORM_PATHS.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 960,
+      "sha256": "846f43421455c8a3dfeeb25ecec18c0b9d204f81efdcb553614a3a84141e8165"
+    },
+    {
+      "path": "legal/REVIEW.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 884,
+      "sha256": "63ce7b5a535ce5deff387e7afa7552b5b62209802edbdda1562b573c04b8cff2"
+    },
+    {
+      "path": "legal/RIGHTS_AUDIT.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 889,
+      "sha256": "e8bf2317f3a3f0dd6d9ae584b328f1d2803a9afb47205b22f3d9373d7146885e"
+    },
+    {
+      "path": "provenance/ADAPTATION.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 1111,
+      "sha256": "f42e3f97dea2842d231a8ad619eef7a6e478eea20c0be64cf0720b51be4ff149"
+    },
+    {
+      "path": "provenance/SOURCE_LEDGER.json",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 7373,
+      "sha256": "7ab5547a8f7d5f3b0df7b3608cdd4f0fe62aa45a7d29f7840ccde0f3e5861c1c"
+    },
+    {
+      "path": "reports/RELEASE_AUDIT.md",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 1725,
+      "sha256": "f77412223753c35297907d288f03f8345d684003920db22bf9241c0332b5b0d9"
+    },
+    {
+      "path": "rights-manifest.json",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 63193,
+      "sha256": "b525c3938fd25253449a2053c6716355296384373ed6850e2574e65ff7c10afc"
+    },
+    {
+      "path": "skills/r03-architecture/README.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 338,
+      "sha256": "23c726d53826de8f434058bf028217d8a7a71a95a6f73086a72e75504bdd1d4b"
+    },
+    {
+      "path": "skills/r03-architecture/SKILL.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 3013,
+      "sha256": "f9c4eebf3ea3bd247c6dab2533068099892c9c5d0b14fe938dfc9fcf936305b1"
+    },
+    {
+      "path": "skills/r03-architecture/examples.md",
+      "classification": "PUBLIC_SYNTHETIC_EXAMPLE",
+      "bytes": 1996,
+      "sha256": "0dec69c4a7fd1b7e1e94d437948fce070f7fb49cf96d379627981449dfee5ce8"
+    },
+    {
+      "path": "skills/r03-architecture/references/core.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 9566,
+      "sha256": "40cd140aeeabaee48fd1565d16506d9f7a5fb8c139e778231c26bb43da4aafa7"
+    },
+    {
+      "path": "skills/r03-architecture/references/expert-index.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 2820,
+      "sha256": "349554194cf99cab288342f709258ebea6242de10a92355e5844afda4f88d77e"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e01-parnas.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1119,
+      "sha256": "a9c8c8eb86a0a71edd788fc72e42285c0b438da04c44bf79ccdd0569e72f60c6"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e02-ousterhout.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1084,
+      "sha256": "6a11befa915a91f7a5bde1e533649ae7648d01320188628b06c4816898e2a20f"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e03-brooks.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1146,
+      "sha256": "924cdfe48646cd2dd9d3fd62308da3a00b7e62d5d93170e322887d069a1297e1"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e04-shaw.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1163,
+      "sha256": "5def2653f34f32e312b0c46a4b1b8a35fed91dcf62cba9f3078f0822e4fad125"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e05-kazman.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1086,
+      "sha256": "7cb5e26756db6a347c0634fdb6deb989fb2599ac0afc2e8828447f7bbc39ff3d"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e06-liskov.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1152,
+      "sha256": "29a47cac87abb28590dd40d5a33a6caeccd6e3f71c6f627c46b4d4668a20e3c9"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e07-fowler.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1136,
+      "sha256": "cafb11abd61b82e67107af7958c258c928753533ed37ffb3361d87d6f35a6d82"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e08-hipp.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1121,
+      "sha256": "cdebfd3a4b29d63f7fff7824bf78b5a01512f4da81a85733f87b46a94743599e"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e09-lamport.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 2754,
+      "sha256": "82881dea0499dde4e2a5f07962986132a26ed6de83dc57c8fc1afb6b092da670"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e10-nygard.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1098,
+      "sha256": "a6e3ad1403b39bd147df7ab4787e01c9a4010fffcaa0f2f7ea5abc29927efbb5"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e11-helland.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1146,
+      "sha256": "b8e712992f85ad49c0fd89724a5196796bafd8b494a5f4b78334b95d32a588aa"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e12-kleppmann.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1130,
+      "sha256": "311bd0649aa3fd31e7f0c8daa39b43345a24201a1c5fa1cc2d512c986fc0c84b"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e13-hohpe.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1158,
+      "sha256": "aa4645845f578b8f64e9e6a50dfa85223f291afb2fc5124945bbd87226a22272"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e14-beck.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1141,
+      "sha256": "c5683453f22c6426420c69969abb6e0a11e2d00d2f24ab85df1b5642d65662d1"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e15-kay.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1139,
+      "sha256": "f975ac333f39c629608e540437a9348ddd7ba50328a3025e885d3798a788918a"
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e16-dijkstra.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1276,
+      "sha256": "07db515da892510a09c2cc4755d861eab0d9a3ae5ea7266d200e638dd92f95aa"
+    },
+    {
+      "path": "skills/r03-architecture/references/handoff.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 1674,
+      "sha256": "5fbcf89e49cf7008d25e9c364945815eba2ff1fc3ee1ba238b4bcfad493178f0"
+    },
+    {
+      "path": "skills/r03-architecture/references/loading.md",
+      "classification": "PUBLIC_RUNTIME",
+      "bytes": 2620,
+      "sha256": "deac3e7deb98552b97beba4312901af1999955f3262902017d1af67c2be0864f"
+    },
+    {
+      "path": "skills/r03-architecture/tests/cases.json",
+      "classification": "PUBLIC_SYNTHETIC_EXAMPLE",
+      "bytes": 7383,
+      "sha256": "485ae8f5b72c23ef36e3d7e663d8920b64a348f0542e0dfa925042f66395121d"
+    },
+    {
+      "path": "tests/test_release_checks.py",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 1765,
+      "sha256": "a903f81d58f6cbd0e00fe91317af0460d55e457753ef851105f339db528f360b"
+    },
+    {
+      "path": "tools/check_release.py",
+      "classification": "PUBLIC_REFERENCE",
+      "bytes": 14674,
+      "sha256": "d21a85c3dbcaf1a615a151a969a2bf955ad4f5fd8db8b297478d8bd5bea6e7ea"
+    }
+  ]
+}

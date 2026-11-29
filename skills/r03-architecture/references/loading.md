@@ -1,0 +1,13 @@
+# Progressive loading contract
+
+The index describes triggers and local targets for E01–E16. Use only sources authorized for the request. A topic name does not confer access. Resolve the exact available packet version through the release identity. Prefer zero notes when the problem is already decidable. Otherwise choose cues by marginal decision value, domain applicability and cost. Combine cues only if each supplies a distinct relevant premise, alternative or check.
+
+When using a cue, retain the source reference, original question, premise, valid counterexample, and any effective rebuttal or unknown that changes applicability. A thin projection must preserve necessary timing, scope, negation and exceptions. Treat a rejected overclaim and its reason as a pair. Overlapping sources or event windows do not increase independent evidence. Shared conclusions about narrowly scoped effect deduplication, independent evidence and complete evaluation baselines apply only within their premises. Other similarities do not merge evidence.
+
+Where material, record candidate, selection reason, cue, source revision, expanded text identity, actual compiled/exposed projection, and attributable use. Prepared, Sent, ACK, Selected, Expanded, ModelExposed, ActuallyUsed, Accepted and Verified are separate facts. Use measured byte counts only for byte cost. Token cost needs the actual tokenizer and projection. Mark absent eligible evidence UNKNOWN. A search miss describes the searched scope.
+
+Handle conflicting versions or challenged provenance by narrowing or suspending the dependent claim, recording dissent and consulting the responsible source. If permission changes, stop further unauthorized use and follow the current authority for cache handling. Prior exposure stays in the historical record. If a relevant guard cannot fit, omit the claim and continue the decisions the remaining evidence supports.
+
+E04 representation/diagnosis remains an open family. Mechanism-mapping prompts and explicit prior-case comparisons remain separate evaluation hypotheses. The more invasive integration remains deferred. These choices leave the twelve-module core intact.
+
+Use the failure location to choose the correction. A knowledge error is an invalid cue or inaccurate interpretation. A selection error applies a valid cue to a task outside its premises. A projection error drops a premise or counterexample after a correct selection. An applicable cue on atomic deduplication becomes unsound if its actual retention window was omitted. Omit the dependent conclusion entirely when its required guard cannot travel with it.

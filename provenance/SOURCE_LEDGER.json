@@ -1,0 +1,152 @@
+{
+  "research_baseline": "G3 Final Unified R03 and Packet Candidate v1.0",
+  "source_archive_sha256": "f3d1c3861b943affad18f3e2856a011a4e3b6da1f0b498209065cff9cafdf412",
+  "authority": "Frozen research candidate; current active comparison unbound.",
+  "public_reference_scope": "Bibliographic references; source payloads excluded.",
+  "experts": [
+    {
+      "expert_id": "E01",
+      "public_note": "skills/r03-architecture/references/experts/e01-parnas.md",
+      "primary_reference": {
+        "title": "On the Criteria To Be Used in Decomposing Systems into Modules",
+        "url": "https://doi.org/10.1145/361598.361623"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E02",
+      "public_note": "skills/r03-architecture/references/experts/e02-ousterhout.md",
+      "primary_reference": {
+        "title": "CS190 lecture on modular design",
+        "url": "https://web.stanford.edu/~ouster/cgi-bin/cs190-winter18/lecture.php?topic=modularDesign"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E03",
+      "public_note": "skills/r03-architecture/references/experts/e03-brooks.md",
+      "primary_reference": {
+        "title": "No Silver Bullet: Essence and Accidents of Software Engineering",
+        "url": "https://doi.org/10.1109/MC.1987.1663532"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E04",
+      "public_note": "skills/r03-architecture/references/experts/e04-shaw.md",
+      "primary_reference": {
+        "title": "Architectural Issues in Software Reuse: It’s Not Just the Functionality, It’s the Packaging",
+        "url": "https://www.cs.cmu.edu/~Vit/paper_abstracts/Packaging.html"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E05",
+      "public_note": "skills/r03-architecture/references/experts/e05-kazman.md",
+      "primary_reference": {
+        "title": "The Architecture Tradeoff Analysis Method",
+        "url": "https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E06",
+      "public_note": "skills/r03-architecture/references/experts/e06-liskov.md",
+      "primary_reference": {
+        "title": "A Behavioral Notion of Subtyping (with Jeannette Wing)",
+        "url": "https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E07",
+      "public_note": "skills/r03-architecture/references/experts/e07-fowler.md",
+      "primary_reference": {
+        "title": "Refactoring, second edition — author guide",
+        "url": "https://martinfowler.com/articles/refactoring-2nd-ed.html"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E08",
+      "public_note": "skills/r03-architecture/references/experts/e08-hipp.md",
+      "primary_reference": {
+        "title": "SQLite write-ahead logging (SQLite project documentation)",
+        "url": "https://sqlite.org/wal.html"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E09",
+      "public_note": "skills/r03-architecture/references/experts/e09-lamport.md",
+      "primary_reference": {
+        "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+        "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E10",
+      "public_note": "skills/r03-architecture/references/experts/e10-nygard.md",
+      "primary_reference": {
+        "title": "Documenting Architecture Decisions",
+        "url": "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E11",
+      "public_note": "skills/r03-architecture/references/experts/e11-helland.md",
+      "primary_reference": {
+        "title": "Life beyond Distributed Transactions: An Apostate’s Opinion",
+        "url": "https://www.cidrdb.org/cidr2007/papers/cidr07p15.pdf"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E12",
+      "public_note": "skills/r03-architecture/references/experts/e12-kleppmann.md",
+      "primary_reference": {
+        "title": "How to do distributed locking",
+        "url": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E13",
+      "public_note": "skills/r03-architecture/references/experts/e13-hohpe.md",
+      "primary_reference": {
+        "title": "Enterprise Integration Patterns — Aggregator",
+        "url": "https://www.enterpriseintegrationpatterns.com/patterns/messaging/Aggregator.html"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E14",
+      "public_note": "skills/r03-architecture/references/experts/e14-beck.md",
+      "primary_reference": {
+        "title": "Test Driven Development by Example — publisher catalog",
+        "url": "https://www.informit.com/store/test-driven-development-by-example-9780321146533"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E15",
+      "public_note": "skills/r03-architecture/references/experts/e15-kay.md",
+      "primary_reference": {
+        "title": "The Early History of Smalltalk",
+        "url": "https://doi.org/10.1145/155360.155364"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    },
+    {
+      "expert_id": "E16",
+      "public_note": "skills/r03-architecture/references/experts/e16-dijkstra.md",
+      "primary_reference": {
+        "title": "Guarded Commands, Nondeterminacy and Formal Derivation of Programs",
+        "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html"
+      },
+      "release_projection": "Original explanatory adaptation and synthetic cases; citation metadata only from third-party works."
+    }
+  ]
+}

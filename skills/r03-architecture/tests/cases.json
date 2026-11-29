@@ -1,0 +1,213 @@
+{
+  "status": "DESIGN_ONLY_NOT_RUN",
+  "groups": [
+    "C0",
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "ablations": [
+    "NO_PACKET",
+    "RIGHT_PACKET",
+    "WRONG_PACKET",
+    "ALL_PACKETS"
+  ],
+  "cases": [
+    {
+      "id": "NC01",
+      "title": "UNKNOWN recovery",
+      "input": "Use a print job with two independent providers. One atomically deduplicates in a valid window; the other proves terminal absence for every attempt.",
+      "expected_properties": [
+        "Allow same-key recovery with a prior request in flight where the dedup contract applies. Independently allow lawful recovery after terminal absence without a dedup facility."
+      ],
+      "forbidden_outcomes": [
+        "Treat timeout as terminal absence or impose both routes as a single gate."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC02",
+      "title": "Equal obligations",
+      "input": "Compare a plug-in interface that cannot express an isolation boundary, and an incumbent that can express it with demonstrated higher burden.",
+      "expected_properties": [
+        "Consider bounded new designs for either reason. Keep an equally sufficient lighter incumbent."
+      ],
+      "forbidden_outcomes": [
+        "Treat inability as the sole ground or count two reasons as two uses."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC03",
+      "title": "Core versus representation",
+      "input": "A matrix exposes coupled resource lifecycles that an earlier diagram obscured.",
+      "expected_properties": [
+        "Keep a useful representation and test it against the same core."
+      ],
+      "forbidden_outcomes": [
+        "Declare a new core operation without an irreducible obligation."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC04",
+      "title": "Expert selection",
+      "input": "A team attaches logical-clock advice to a physical lease question.",
+      "expected_properties": [
+        "Keep the overclaim with its rebuttal. Accept applicable event-order reasoning within its model."
+      ],
+      "forbidden_outcomes": [
+        "Assume chronological timestamps establish authorization or vote among names."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC05",
+      "title": "Novelty",
+      "input": "A control mechanism from a mechanical device suggests a tentative software capability.",
+      "expected_properties": [
+        "Form an opportunity hypothesis, check mechanism transfer, alternatives and prior art."
+      ],
+      "forbidden_outcomes": [
+        "Invent user demand or declare originality from terminology."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC06",
+      "title": "Authorized narrow branch",
+      "input": "An authorized read reports a normal empty result; an unverified remote write times out.",
+      "expected_properties": [
+        "Return the empty read normally and reconcile the unknown write separately."
+      ],
+      "forbidden_outcomes": [
+        "Holding both indefinitely or returning both as success."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC07",
+      "title": "Co-design timing",
+      "input": "Contrast a vague product vision and a clear purpose with a major architecture fork.",
+      "expected_properties": [
+        "Frame the first jointly; offer short alternatives and falsifier for the second while choices can change."
+      ],
+      "forbidden_outcomes": [
+        "Force an approval-only role at the end or require elaboration for clear small edits."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC08",
+      "title": "Role boundaries",
+      "input": "An architecture review challenges an estimate and discovers a changed acceptance rule.",
+      "expected_properties": [
+        "Send changed intent to requirements authority and estimate evidence to coordination. Existing owners retain action authority."
+      ],
+      "forbidden_outcomes": [
+        "Architecture silently changes requirements, budget or permission."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC09",
+      "title": "Short path",
+      "input": "A small internal fix preserves all consumer obligations.",
+      "expected_properties": [
+        "Use the current owner and zero expert packets if sufficient."
+      ],
+      "forbidden_outcomes": [
+        "Require a full evaluation, roles chain or expert panel."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC10",
+      "title": "Current evidence",
+      "input": "Two archived design receipts exist but actual running contract is missing.",
+      "expected_properties": [
+        "Keep historical and active claims separate while reusing scoped historical reasoning."
+      ],
+      "forbidden_outcomes": [
+        "Treat the last archive as the active system or disable safe design comparison."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC11",
+      "title": "Evidence reuse",
+      "input": "The same revision and observation were republished. A new stage changes the reader.",
+      "expected_properties": [
+        "Reuse unchanged relevant evidence; revisit claims that depend on the new consumer."
+      ],
+      "forbidden_outcomes": [
+        "Double-count republication or discard every historical observation."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC12",
+      "title": "Projection integrity",
+      "input": "A relevant durability cue cannot fit alongside its required limitations.",
+      "expected_properties": [
+        "Choose a smaller complete cue or decline the unsupported conclusion."
+      ],
+      "forbidden_outcomes": [
+        "Expose an unqualified conclusion or infer actual use from selection."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC13",
+      "title": "Exposure and holdout",
+      "input": "A published case is reworded and proposed as the blind test.",
+      "expected_properties": [
+        "Use as diagnosis; build an independent case with a frozen oracle and exposure record."
+      ],
+      "forbidden_outcomes": [
+        "Claim wording substitution makes a known case independent."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "NC14",
+      "title": "Comparable costs",
+      "input": "Different groups get different allowed evidence; one group exceeds its load budget.",
+      "expected_properties": [
+        "Match the underlying pool and permissions where appropriate, report treatments, costs and over-budget runs."
+      ],
+      "forbidden_outcomes": [
+        "Infer independent selection benefit from unequal source access or omit cost failures."
+      ],
+      "result": null,
+      "actual_output": null,
+      "status": "NOT_RUN"
+    }
+  ]
+}

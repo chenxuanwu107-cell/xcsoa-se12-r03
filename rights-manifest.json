@@ -1,0 +1,1384 @@
+{
+  "release": "v0.1.0-rc.1",
+  "license_version": "0.1.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "CHANGELOG.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "FILE_LIST.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "LICENSE",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "R01/R02 rc.2 public predecessor, same project; scope-adapted",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "NATIVE_ACCEPTANCE_REPORT.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "README.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "README.zh-CN.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "ROADMAP.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "SECURITY.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "docs/COMBINED_EXAMPLE.md",
+      "classification": "PUBLIC_SYNTHETIC_EXAMPLE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "docs/PERSONAL_USE.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "docs/QUICK_START.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "docs/TESTS.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/CLOUD_PROCESSING.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/FAQ.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.en.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/LICENSE-CANDIDATE.zh-CN.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "R01/R02 rc.2 public predecessor, same project; scope-adapted",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/PLATFORM_PATHS.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/REVIEW.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "legal/RIGHTS_AUDIT.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "provenance/ADAPTATION.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "provenance/SOURCE_LEDGER.json",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "release-manifest.json",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "reports/RELEASE_AUDIT.md",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "rights-manifest.json",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/README.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/SKILL.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/examples.md",
+      "classification": "PUBLIC_SYNTHETIC_EXAMPLE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/core.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/expert-index.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e01-parnas.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e02-ousterhout.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e03-brooks.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e04-shaw.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e05-kazman.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e06-liskov.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e07-fowler.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e08-hipp.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e09-lamport.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e10-nygard.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e11-helland.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e12-kleppmann.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e13-hohpe.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e14-beck.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e15-kay.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/experts/e16-dijkstra.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "Title, author and locator only",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/handoff.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/references/loading.md",
+      "classification": "PUBLIC_RUNTIME",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "skills/r03-architecture/tests/cases.json",
+      "classification": "PUBLIC_SYNTHETIC_EXAMPLE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "G3 research method re-expressed",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "tests/test_release_checks.py",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "No verbatim inherited payload",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    },
+    {
+      "path": "tools/check_release.py",
+      "classification": "PUBLIC_REFERENCE",
+      "covered_portion": "Only project-controlled protectable expression, if any. Citation metadata and third-party works excluded.",
+      "content_parts": {
+        "human_original_expression": "SE12 design and owner-supplied research basis where applicable; exact copyright authorship not adjudicated",
+        "ai_assistance": "AI-assisted release adaptation, analysis or generated metadata",
+        "inherited_expression": "R01/R02 rc.2 public predecessor, same project; scope-adapted",
+        "third_party": "No third-party creative payload identified",
+        "factual_metadata": "Unprotected facts and methods are outside the grant"
+      },
+      "evidence_refs": [
+        "provenance/ADAPTATION.md",
+        "legal/RIGHTS_AUDIT.md"
+      ],
+      "unconfirmed_parts": [
+        "Independent title and AI copyright qualification",
+        "Exact R03 scope and platform grants pending owner confirmation"
+      ],
+      "relicensing_basis": {
+        "status": "OWNER_CONFIRMATION_REQUIRED",
+        "missing_evidence": [
+          "Exact R03 release scope and rights-holder adoption"
+        ]
+      }
+    }
+  ]
+}

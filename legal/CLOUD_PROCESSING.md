@@ -1,0 +1,3 @@
+# Technical processing under Section 4
+
+Under the [license](../LICENSE), a provider may process the Skill for an eligible individual's permitted task within the specified narrow technical permission and the actual product agreement. Before submitting, check the actual account, who controls the environment, mandatory terms, training rights, retention and additional recipients. A local client can still send prompts to a remote provider. If mandatory terms exceed the grant, use a compatible path or obtain separately approved permission. Product-specific compatibility is unverified. GitHub distribution is subject to its own terms and the [platform review](PLATFORM_PATHS.md).
